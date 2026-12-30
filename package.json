@@ -1,0 +1,13 @@
+{
+  "name": "miladves-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Miladves için mor temalı, kendi kendini güncelleyen GitHub profili.",
+  "scripts": {
+    "build": "node scripts/generate.mjs",
+    "build:offline": "node scripts/generate.mjs --offline",
+    "preview": "python3 -m http.server 8765 --bind 127.0.0.1"
+  },
+  "engines": { "node": ">=18" }
+}

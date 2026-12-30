@@ -1,0 +1,48 @@
+{
+  "username": "Miladvescim",
+  "displayName": "Miladves",
+  "title": "Discord Bots & Backend Developer",
+  "subtitle": "JavaScript first / Bots, tools & automation",
+  "about": [
+    "I build Discord bots and community systems.",
+    "JavaScript, Node.js and Discord.js are my tools.",
+    "I turn ideas into practical, custom tools.",
+    "Bot systems, launchers and side projects.",
+    "Building, learning and making things my own."
+  ],
+  "stack": ["JavaScript", "Node.js", "Discord.js", "Express", "MongoDB", "EJS", "Handlebars", "CSS", "Git"],
+  "repositories": [
+    {
+      "name": "bewrk.xd-v13-bot",
+      "label": "DISCORD BOT",
+      "description": "Discord toplulukları için JavaScript tabanlı bot projesi.",
+      "descriptionEnglish": "A JavaScript bot project for Discord communities.",
+      "tags": ["JavaScript", "Discord.js v13", "Node.js"],
+      "icon": "bot"
+    },
+    {
+      "name": "Aura-Bot-System",
+      "label": "BOT SİSTEMİ",
+      "description": "Aura bot sistemi için herkese açık proje deposu.",
+      "descriptionEnglish": "A public repository for the Aura bot system.",
+      "tags": ["Aura", "Bot system"],
+      "icon": "layers"
+    },
+    {
+      "name": "Nela-Launcher",
+      "label": "LAUNCHER PROJESİ",
+      "description": "Nela Launcher. Bambaşka bir oyun tarzı fikri.",
+      "descriptionEnglish": "Nela Launcher. A different approach to gaming.",
+      "tags": ["Nela", "Launcher"],
+      "icon": "window"
+    },
+    {
+      "name": "AuraProject-FPS-Booster",
+      "label": "ARAÇ PROJESİ",
+      "description": "AuraProject FPS Booster projesinin GitHub deposu.",
+      "descriptionEnglish": "The GitHub repository for AuraProject FPS Booster.",
+      "tags": ["AuraProject", "Tools"],
+      "icon": "bolt"
+    }
+  ]
+}
